@@ -286,6 +286,21 @@
           },
           "url": "https://github.com/TeeTee-Ropan/TeeTools-vpm/releases/download/V1.2.0/dev.teetools.playtester-1.2.0.zip",
           "zipSHA256": "f47173849fdfd8cd54ac083716f4b51bf6b1682f2fb183e1b4866918306339c5"
+        },
+        "1.3.0": {
+          "name": "dev.teetools.playtester",
+          "displayName": "TeeTools - Play Tester",
+          "version": "1.3.0",
+          "unity": "2019.4",
+          "description": "Test your avatar in Unity Play Mode without uploading: VRChat-style walk, run, jump, crouch and prone, an optional personal mirror, a dance / emote player for any animation clip, and a VR mode (beta) to test in a headset with head, hand and crouch tracking. Runs on top of Lyuma's Av3Emulator, which is installed automatically. English / 日本語.",
+          "author": {
+            "name": "TeeTools"
+          },
+          "vpmDependencies": {
+            "lyuma.av3emulator": ">=3.4.0"
+          },
+          "url": "https://github.com/TeeTee-Ropan/TeeTools-vpm/releases/download/V1.3.0/dev.teetools.playtester-1.3.0.zip",
+          "zipSHA256": "e86b66748c0e2362940f94643127f07f76ee0362e958baf76f5c7f7f09c9d3ca"
         }
       }
     }
