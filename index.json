@@ -361,6 +361,36 @@
           },
           "url": "https://github.com/TeeTee-Ropan/TeeTools-vpm/releases/download/V1.5.0/dev.teetools.playtester-1.5.0.zip",
           "zipSHA256": "355aaee96be3c94acada549623c8342c8dfd89590edd2845506ebb8a7c3801e2"
+        },
+        "1.5.1": {
+          "name": "dev.teetools.playtester",
+          "displayName": "TeeTools - Play Tester",
+          "version": "1.5.1",
+          "unity": "2019.4",
+          "description": "Test your avatar in Unity Play Mode without uploading: VRChat-style walk, run, jump, crouch and prone, an optional personal mirror, a dance / emote player for any animation clip, and first / third person on desktop, a mirror stage (pinned copy + real mirror), and a VR mode (beta) to test in a headset with head, hand and crouch tracking. Runs on top of Lyuma's Av3Emulator, which is installed automatically. English / 日本語.",
+          "author": {
+            "name": "TeeTools"
+          },
+          "vpmDependencies": {
+            "lyuma.av3emulator": ">=3.4.0"
+          },
+          "url": "https://github.com/TeeTee-Ropan/TeeTools-vpm/releases/download/V1.5.1/dev.teetools.playtester-1.5.1.zip",
+          "zipSHA256": "1bff71ad19980a7f1821817c009d12ca3a7be22a873caee74108a135acc8c401"
+        },
+        "1.5.2": {
+          "name": "dev.teetools.playtester",
+          "displayName": "TeeTools - Play Tester",
+          "version": "1.5.2",
+          "unity": "2019.4",
+          "description": "Test your avatar in Unity Play Mode without uploading: VRChat-style walk, run, jump, crouch and prone, an optional personal mirror, a dance / emote player for any animation clip, and first / third person on desktop, a mirror stage (pinned copy + real mirror), and a VR mode (beta) to test in a headset with head, hand and crouch tracking. Runs on top of Lyuma's Av3Emulator, which is installed automatically. English / 日本語.",
+          "author": {
+            "name": "TeeTools"
+          },
+          "vpmDependencies": {
+            "lyuma.av3emulator": ">=3.4.0"
+          },
+          "url": "https://github.com/TeeTee-Ropan/TeeTools-vpm/releases/download/V1.5.2/dev.teetools.playtester-1.5.2.zip",
+          "zipSHA256": "020f9b2a5ba5b818206207bd2b1eac566059d600583910361eeb9ef8756adbad"
         }
       }
     }
