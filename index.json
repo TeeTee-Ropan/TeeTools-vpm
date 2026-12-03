@@ -393,6 +393,25 @@
           "zipSHA256": "020f9b2a5ba5b818206207bd2b1eac566059d600583910361eeb9ef8756adbad"
         }
       }
+    },
+    "dev.teetools.clothesmaster": {
+      "versions": {
+        "0.1.0": {
+          "name": "dev.teetools.clothesmaster",
+          "displayName": "TeeTools - Clothes Master",
+          "version": "0.1.0",
+          "unity": "2022.3",
+          "description": "Fits any outfit onto any avatar: live avatar scan, automatic bone mapping, size/thickness fitting with no clipping, and Modular Avatar setup (Merge Armature / Bone Proxy).",
+          "author": {
+            "name": "TeeTools"
+          },
+          "vpmDependencies": {
+            "nadena.dev.modular-avatar": ">=1.9.0"
+          },
+          "url": "https://github.com/TeeTee-Ropan/TeeTools-vpm/releases/download/ClothesMaster-V0.1.0/dev.teetools.clothesmaster-0.1.0.zip",
+          "zipSHA256": "b3966aa6564a452a8ccf18afc8632ed6d1b7d2f329e9e12385bb177b5b48021d"
+        }
+      }
     }
   }
 }
