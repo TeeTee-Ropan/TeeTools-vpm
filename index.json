@@ -406,6 +406,115 @@
           },
           "url": "https://github.com/TeeTee-Ropan/TeeTools-vpm/releases/download/V1.5.3/dev.teetools.playtester-1.5.3.zip",
           "zipSHA256": "5bfdf1db687ca8cb28b165ca00a0c779704a667644ae93b3f1de091c8ebf0380"
+        },
+        "1.6.0": {
+          "name": "dev.teetools.playtester",
+          "displayName": "TeeTools - Play Tester",
+          "version": "1.6.0",
+          "unity": "2019.4",
+          "description": "Test your avatar in Unity Play Mode without uploading: VRChat-style walk, run, jump, crouch and prone, an optional personal mirror, a dance / emote player for any animation clip, and first / third person on desktop, a mirror stage (pinned copy + real mirror), and a VR mode (beta) to test in a headset with head, hand and crouch tracking. Runs on top of Lyuma's Av3Emulator, which is installed automatically. English / 日本語.",
+          "author": {
+            "name": "TeeTools"
+          },
+          "vpmDependencies": {
+            "lyuma.av3emulator": ">=3.4.0"
+          },
+          "url": "https://github.com/TeeTee-Ropan/TeeTools-vpm/releases/download/V1.6.0/dev.teetools.playtester-1.6.0.zip",
+          "zipSHA256": "738b1b8d90794a5356654a8b768a0ecd6aa53fe270ba74161a899d8724154939"
+        }
+      }
+    },
+    "dev.teetools.clothesmaster": {
+      "versions": {
+        "0.1.0": {
+          "name": "dev.teetools.clothesmaster",
+          "displayName": "TeeTools - Clothes Master",
+          "version": "0.1.0",
+          "unity": "2022.3",
+          "description": "Fits any outfit onto any avatar: live avatar scan, automatic bone mapping, size/thickness fitting with no clipping, and Modular Avatar setup (Merge Armature / Bone Proxy).",
+          "author": {
+            "name": "TeeTools"
+          },
+          "vpmDependencies": {
+            "nadena.dev.modular-avatar": ">=1.9.0"
+          },
+          "url": "https://github.com/TeeTee-Ropan/TeeTools-vpm/releases/download/ClothesMaster-V0.1.0/dev.teetools.clothesmaster-0.1.0.zip",
+          "zipSHA256": "b3966aa6564a452a8ccf18afc8632ed6d1b7d2f329e9e12385bb177b5b48021d"
+        },
+        "0.2.0": {
+          "name": "dev.teetools.clothesmaster",
+          "displayName": "TeeTools - Clothes Master",
+          "version": "0.2.0",
+          "unity": "2022.3",
+          "description": "Fits any outfit onto any avatar: live scan, automatic bone mapping, size/thickness fitting, pose-tested no-clip fit (inner layers like bra/underwear), real foot fit for shoes, and Modular Avatar setup.",
+          "author": {
+            "name": "TeeTools"
+          },
+          "vpmDependencies": {
+            "nadena.dev.modular-avatar": ">=1.9.0"
+          },
+          "url": "https://github.com/TeeTee-Ropan/TeeTools-vpm/releases/download/ClothesMaster-V0.2.0/dev.teetools.clothesmaster-0.2.0.zip",
+          "zipSHA256": "ea6076682a790f8ad7ab516f8d2286b893a2c5fdb072519a3bfdfe0521f75191"
+        },
+        "0.3.0": {
+          "name": "dev.teetools.clothesmaster",
+          "displayName": "TeeTools - Clothes Master",
+          "version": "0.3.0",
+          "unity": "2022.3",
+          "description": "Fits any outfit onto any avatar: live scan, bone mapping, size/thickness fitting, fast pose-tested no-clip fit with inner layers, shoe and hat fitting, accessories without Hips, and Modular Avatar setup.",
+          "author": {
+            "name": "TeeTools"
+          },
+          "vpmDependencies": {
+            "nadena.dev.modular-avatar": ">=1.9.0"
+          },
+          "url": "https://github.com/TeeTee-Ropan/TeeTools-vpm/releases/download/ClothesMaster-V0.3.0/dev.teetools.clothesmaster-0.3.0.zip",
+          "zipSHA256": "e76f0946d137b9c2cbeb02cc73f49c6492e82c7edd761a0ea61b776db1e4ac8c"
+        },
+        "0.4.0": {
+          "name": "dev.teetools.clothesmaster",
+          "displayName": "TeeTools - Clothes Master",
+          "version": "0.4.0",
+          "unity": "2022.3",
+          "description": "Fits any outfit onto any avatar: live scan, bone mapping, size fitting, pose-tested no-clip fit, shoe and hat fitting, accessories without Hips, in-editor pose preview with clipping check, and Modular Avatar setup.",
+          "author": {
+            "name": "TeeTools"
+          },
+          "vpmDependencies": {
+            "nadena.dev.modular-avatar": ">=1.9.0"
+          },
+          "url": "https://github.com/TeeTee-Ropan/TeeTools-vpm/releases/download/ClothesMaster-V0.4.0/dev.teetools.clothesmaster-0.4.0.zip",
+          "zipSHA256": "ed4292df2a7de4e5151855d06ceaaebe0c313f3788554f9d4d3835da91c9e59a"
+        },
+        "0.5.0": {
+          "name": "dev.teetools.clothesmaster",
+          "displayName": "TeeTools - Clothes Master",
+          "version": "0.5.0",
+          "unity": "2022.3",
+          "description": "Fits any outfit onto any avatar: live scan, bone mapping, size fitting, pose-tested no-clip fit, cavity fit for shoes/gloves/hats from the real body surface, accessories without Hips, in-editor pose preview, and Modular Avatar setup.",
+          "author": {
+            "name": "TeeTools"
+          },
+          "vpmDependencies": {
+            "nadena.dev.modular-avatar": ">=1.9.0"
+          },
+          "url": "https://github.com/TeeTee-Ropan/TeeTools-vpm/releases/download/ClothesMaster-V0.5.0/dev.teetools.clothesmaster-0.5.0.zip",
+          "zipSHA256": "70261ce6f24658a090b27f415d3eab145eaa60ccbc5f4defd145db7c1ddeca2b"
+        },
+        "0.5.1": {
+          "name": "dev.teetools.clothesmaster",
+          "displayName": "TeeTools - Clothes Master",
+          "version": "0.5.1",
+          "unity": "2022.3",
+          "description": "Fits any outfit onto any avatar: live scan, bone mapping, size fitting, pose-tested no-clip fit, cavity fit for shoes/gloves/hats from the real body surface, accessories without Hips, in-editor pose preview, and Modular Avatar setup.",
+          "author": {
+            "name": "TeeTools"
+          },
+          "vpmDependencies": {
+            "nadena.dev.modular-avatar": ">=1.9.0"
+          },
+          "url": "https://github.com/TeeTee-Ropan/TeeTools-vpm/releases/download/ClothesMaster-V0.5.1/dev.teetools.clothesmaster-0.5.1.zip",
+          "zipSHA256": "2f83f8f5c8b834d95aba0510ac7218398660af0fb05fd1abc933d83242d79205"
         }
       }
     }
